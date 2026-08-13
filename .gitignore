@@ -1,0 +1,16 @@
+.venv/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.coverage
+htmlcov/
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# Generated market data, reports, and local development records
+data/
+output/
+agent-teams/

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ashare-longterm"
+version = "0.1.0"
+description = "Local A-share long-term screening and low-frequency backtesting toolkit."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+data = ["akshare>=1.16", "tushare>=1.4", "pandas>=2.0", "duckdb>=1.0"]
+
+[project.scripts]
+ashare-longterm = "ashare_longterm.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
